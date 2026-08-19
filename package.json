@@ -1,0 +1,10 @@
+{
+  "name": "crypto-price-viewer",
+  "version": "1.0.0",
+  "description": "Visualizador de precios de Bitcoin y Ethereum usando la API de CoinGecko",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
